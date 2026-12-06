@@ -1,5 +1,5 @@
 {
   "name": "alrc",
-  "type": "scripts",
+  "type": "installer",
   "version": "1.0.0"
 }
